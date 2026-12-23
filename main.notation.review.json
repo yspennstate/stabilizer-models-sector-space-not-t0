@@ -1,0 +1,121 @@
+{
+  "items": {
+    "70:A_{m'}": {
+      "reason": "The component of A of degree m prime, a second summation index.",
+      "row": 82
+    },
+    "70:U_\\ell": {
+      "reason": "The Pauli unitary U with label ell, a member of the generating set.",
+      "row": 27
+    },
+    "70:U_l": {
+      "reason": "The Pauli unitary U with label l, an element of the subgroup L.",
+      "row": 27
+    },
+    "70:U_q": {
+      "reason": "The Pauli unitary U with a second label q from the group P.",
+      "row": 27
+    },
+    "70:U_{p_i}": {
+      "reason": "The Pauli unitary U whose label is the member p_i of the free family.",
+      "row": 27
+    },
+    "70:U_{p_n}": {
+      "reason": "The Pauli unitary U whose label is the corner move p_n.",
+      "row": 27
+    },
+    "70:W_{m'-m}": {
+      "reason": "The graded piece of W whose degree is a difference of two integers.",
+      "row": 80
+    },
+    "70:\\Lambda_{n+r}": {
+      "reason": "The box Lambda with radius n plus r in place of n.",
+      "row": 153
+    },
+    "70:\\Lambda_{n-r}": {
+      "reason": "The box Lambda with radius n minus r in place of n.",
+      "row": 153
+    },
+    "70:\\RR^2": {
+      "reason": "Cartesian power of the real numbers, that is, the plane.",
+      "row": 1
+    },
+    "70:\\RR^3": {
+      "reason": "Cartesian power of the real numbers, that is, three dimensional space.",
+      "row": 1
+    },
+    "70:\\RR^d": {
+      "reason": "Cartesian power of the real numbers whose exponent d has its own row.",
+      "row": 1
+    },
+    "70:\\ZZ^2": {
+      "reason": "Cartesian power of the integers, the square lattice, with its usual meaning.",
+      "row": 1
+    },
+    "70:\\ZZ^3": {
+      "reason": "Cartesian power of the integers, the cubic lattice, with its usual meaning.",
+      "row": 1
+    },
+    "70:\\chi^{J'}": {
+      "reason": "The same family of characters evaluated at the second set of layers.",
+      "row": 62
+    },
+    "70:\\chi^{J_i}": {
+      "reason": "The same family of characters evaluated at the approximating set of layers.",
+      "row": 62
+    },
+    "70:\\chi^{\\varepsilon'}": {
+      "reason": "The same family of characters evaluated at the second point epsilon prime.",
+      "row": 89
+    },
+    "70:\\chi_I^{-1}": {
+      "reason": "Inverse of the cut off character in the group of characters.",
+      "row": 159
+    },
+    "70:\\chi_n^{-1}": {
+      "reason": "Inverse of the cut off character in the group of characters.",
+      "row": 154
+    },
+    "70:\\mu_{s_1}": {
+      "reason": "The diagonal measure of the state s_1 in the convex combination.",
+      "row": 78
+    },
+    "70:\\sigma^z": {
+      "reason": "The Pauli matrix without the index of the vertex on which it acts.",
+      "row": 128
+    },
+    "70:\\sigma^z_{v+1}": {
+      "reason": "The Pauli matrix at the site following v on the chain of integers.",
+      "row": 128
+    },
+    "70:g'": {
+      "reason": "A second element of the coefficient group G, used only in the subadditivity inequality.",
+      "row": 53
+    },
+    "70:p_1": {
+      "reason": "First member of the sequence whose general term is p_i.",
+      "row": 85
+    },
+    "70:p_{I'}": {
+      "reason": "Product of the members of the sequence over the second finite index set.",
+      "row": 85
+    },
+    "70:t^{-1}": {
+      "reason": "Reciprocal of the weight t in the convex combination.",
+      "row": 83
+    },
+    "70:u_{i+1}": {
+      "reason": "The next term of the sequence of counting values u_i.",
+      "row": 157
+    },
+    "70:target-row-103@def:beta": {
+      "reason": "The statement at this anchor defines the automorphism beta as the big tensor product of the maps Ad u_i, the first use of this sign in the paper.",
+      "row": 103
+    },
+    "70:target-row-82@def:Wm": {
+      "reason": "The passage at this anchor writes W as the direct sum of the subspaces W_m with the big direct sum sign, which is where the symbol is first used.",
+      "row": 82
+    }
+  },
+  "source": "74f8eea0b32708248e1d27989b6250e02a963a4a185686262acaa37cd50b50a8"
+}

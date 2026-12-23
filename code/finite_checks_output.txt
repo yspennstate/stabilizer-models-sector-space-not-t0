@@ -1,0 +1,13 @@
+strings, 2x3x3 box: chains 65536 min length 5 attained 30 monotone paths 30
+Ising, box at (-1, -1) (staircase energy, minimum, number of minimisers): no bias (8, 8, 70) bias (8, 8, 35)
+Ising, box at (-2, -2) (staircase energy, minimum, number of minimisers): no bias (8, 8, 70) bias (8, 8, 35)
+bond paths: each bond once True violated bonds per path {1}
+free spin costs {0}
+string corner moves: costs, number of configurations ({0}, 64)
+one-dimensional model, n = 9 surviving middle triples {(1, 1, 1)}
+one-dimensional model, n = 13 surviving middle triples {(1, 1, 1)}
+ALL CHECKS PASS
+
+real	0m42.888s
+user	0m0.015s
+sys	0m0.045s
