@@ -1,5 +1,7 @@
 # Stabilizer Models Whose Sector Space Is Not T_0
 
+Zenodo: [doi:10.5281/zenodo.25581283](https://doi.org/10.5281/zenodo.25581283) (all versions).
+
 Yitzchak Shmalo
 
 Paper: main.pdf (source main.tex).
